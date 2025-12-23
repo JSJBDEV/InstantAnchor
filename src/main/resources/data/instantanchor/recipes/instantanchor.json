@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "functional",
+  "key": {
+    "E": {
+      "item": "minecraft:anvil"
+    },
+    "O": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    " O ",
+    "OEO",
+    " O "
+  ],
+  "result": {
+    "item": "instantanchor:instantanchor",
+    "count": 1
+  },
+  "show_notification": true
+}

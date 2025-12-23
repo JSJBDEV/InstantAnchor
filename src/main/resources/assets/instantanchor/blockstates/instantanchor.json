@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "static=false": {
+      "model": "instantanchor:blocks/instantanchor"
+    },
+    "static=true": {
+      "model": "instantanchor:blocks/instantanchor_down"
+    }
+  }
+}
